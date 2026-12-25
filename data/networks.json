@@ -526,6 +526,16 @@
 					"name": "GitHub",
 					"url": "https://github.com/ZcashFoundation/zebra",
 					"description": "Zebra repository"
+				},
+				{
+					"name": "ZecBlock",
+					"url": "https://zecblock.com",
+					"description": "Block explorer for Zcash Mainnet"
+				},
+				{
+					"name": "ZecBlock API",
+					"url": "https://zecblock.com/docs",
+					"description": "Public REST API for Zcash Mainnet"
 				}
 			]
 		},
@@ -554,6 +564,16 @@
 					"name": "GitHub",
 					"url": "https://github.com/ZcashFoundation/zebra",
 					"description": "Zebra repository"
+				},
+				{
+					"name": "ZecBlock",
+					"url": "https://testnet.zecblock.com",
+					"description": "Block explorer for Zcash Testnet"
+				},
+				{
+					"name": "ZecBlock API",
+					"url": "https://testnet.zecblock.com/docs",
+					"description": "Public REST API for Zcash Testnet"
 				}
 			]
 		}
